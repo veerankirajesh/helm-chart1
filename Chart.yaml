@@ -1,4 +1,4 @@
-apiVersion: v2
+apiVersion: v1
 name: nginx
 version: 1.0.0
 description: A sample Helm chart for my application # helm show chart .
