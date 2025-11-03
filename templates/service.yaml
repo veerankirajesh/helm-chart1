@@ -1,0 +1,13 @@
+apiVersion: v2
+kind: Service
+metadata:
+  name: nginx
+spec:
+  type: LoadBalancer
+  selector:
+    app: nginx-lb
+    demo: helm
+  ports:
+  - protocol: TCP
+    port: 80        # Service port
+    targetPort: 80  # Pod container port
